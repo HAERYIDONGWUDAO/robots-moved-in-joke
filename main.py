@@ -1,3 +1,9 @@
+"""The Robots Moved In: one-line joke entry.
+
+Revision: the joke works by escalation -- vacuum, kettle, smart lock --
+each appliance claiming a more human role, ending on the lock that
+decides whether the narrator still lives there at all.
+"""
 from pathlib import Path
 ENTRY = 'Our vacuum now schedules family meetings, the kettle judges my tea, and I only live here because the smart lock still recognizes my face.'
 LIMIT = 200
